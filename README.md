@@ -1,4 +1,4 @@
-# 🎓 JavaScript Practice — Objects & Nested Objects  :)
+# 🎓 JavaScript Practice — Objects & Nested Objects
 
 **Practical Coding Exercises | Beginner Level | JavaScript**
 
