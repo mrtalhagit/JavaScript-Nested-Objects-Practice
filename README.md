@@ -1,4 +1,4 @@
-# 🎓 JavaScript Practice — Objects & Nested Objects
+#  🎓 JavaScript Practice — Objects & Nested Objects
 
 **Practical Coding Exercises | Beginner Level | JavaScript**
 
@@ -12,7 +12,7 @@ This repository documents my practice with **JavaScript Objects, Nested Objects,
 
 The goal of this practice session was to understand how to access and work with nested object properties, perform calculations using object data, and combine functions with JavaScript built-in methods.
 
-I worked on a Student Marks Management System consisting of 5 programming challenges involving marks calculation, result checking, and updating student information.
+I worked on a Student Marks Management System consisting of **5** programming challenges involving marks calculation, result checking, and updating student information.
 
 ## 📚 Concepts Explored
 
@@ -79,7 +79,7 @@ javascript-nested-objects-practice/
 git clone https://github.com/your-username/your-repository.git
 ```
 
-**2. Navigate to the project folder**
+**2. Navigate to the project folder>**
 
 ```bash
 cd your-repository
